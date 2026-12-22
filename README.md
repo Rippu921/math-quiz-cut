@@ -39,3 +39,7 @@
 1. `.doc` / `.docx` 通过 Word COM 导出为 PDF；`.pdf` 直接使用
 2. 用 PyMuPDF 读取文字行，按题号（`1．`、`2．`…）定位每道题，并用像素墨迹块找出每一题的真实上下边界，避免公式、上标串到相邻题
 3. 把每道题按原版面渲染成图片，界面中按窗口大小缩放显示
+
+## 许可证
+
+本项目基于 [GNU Lesser General Public License v2.1](LICENSE)（LGPL-2.1）授权。
